@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_alertas">
+
+    <fragment
+        android:id="@+id/nav_alertas"
+        android:name="org.dukard.caronealert4.fragmentos.Menu01Fragment"
+        android:label="Alertas"
+        tools:layout="@layout/menu01" />
+    <fragment
+        android:id="@+id/nav_papelera"
+        android:name="org.dukard.caronealert4.fragmentos.Menu02Fragment"
+        android:label="Papelera"
+        tools:layout="@layout/menu02" />
+</navigation>

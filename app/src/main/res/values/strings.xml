@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CarOneAlert4</string>
+    <string name="title_activity_menuactivity">menuactivity</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Car One</string>
+    <string name="nav_header_subtitle">Caronealert2</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <integer name="google_play_services_version">4030500</integer>
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+</resources>
